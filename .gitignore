@@ -1,0 +1,8 @@
+# binários
+*.o
+*.out
+*.exe
+
+# pastas comuns de build
+/build
+/bin
